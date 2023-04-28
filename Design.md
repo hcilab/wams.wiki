@@ -410,7 +410,7 @@ value from the update.
 
 ## Module Overview
 
-![Graph of all modules except shared](https://github.com/mvanderkamp/wams/blob/master/graphs/full.svg?sanitize=true)
+![Graph of all modules except shared](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/full.svg?sanitize=true)
 
 Note that this graph (and all that follow) merely show explicit file
 associations via a `require()` statement (similar to an `import` or `#include`).
@@ -431,7 +431,7 @@ All graphs were generated using `arkit`, as discussed in the [build tools](#buil
 
 ## Shared
 
-![Graph of shared module](https://github.com/mvanderkamp/wams/blob/master/graphs/shared.svg?sanitize=true)
+![Graph of shared module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/shared.svg?sanitize=true)
 
 To coordinate activity between the client and server, a shared set of resources
 are exposed by
@@ -522,7 +522,7 @@ class provides a two dimensional rectangle class with support for hit detection.
 
 ## Client
 
-![Graph of client module](https://github.com/mvanderkamp/wams/blob/master/graphs/client.svg?sanitize=true)
+![Graph of client module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/client.svg?sanitize=true)
 
 - [ClientController](#clientcontroller)
 - [ClientModel](#clientmodel)
@@ -611,7 +611,7 @@ occur simultaneously, reducing jitter.
 
 ## Server
 
-![Graph of server module](https://github.com/mvanderkamp/wams/blob/master/graphs/server.svg?sanitize=true)
+![Graph of server module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/server.svg?sanitize=true)
 
 - [ServerController](#servercontroller)
 - [GestureController](#gesturecontroller)
@@ -742,7 +742,7 @@ endpoint of the WAMS system.
 
 ## Mixins
 
-![Graph of mixins module](https://github.com/mvanderkamp/wams/blob/master/graphs/mixins.svg?sanitize=true)
+![Graph of mixins module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/mixins.svg?sanitize=true)
 
 - [Lockable](#lockable)
 - [Locker](#locker)
@@ -799,7 +799,7 @@ use this mixin will share the same pool of IDs.
 
 ## Gestures
 
-![Graph of gestures module](https://github.com/mvanderkamp/wams/blob/master/graphs/gestures.svg?sanitize=true)
+![Graph of gestures module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/gestures.svg?sanitize=true)
 
 - [Binding](#binding)
 - [Input](#input)
@@ -846,7 +846,7 @@ class maintains the list of input points.
 
 ## Predefined
 
-![Graph of predefined module](https://github.com/mvanderkamp/wams/blob/master/graphs/predefined.svg?sanitize=true)
+![Graph of predefined module](https://github.com/mvanderkamp/wams.wiki/blob/master/graphs/predefined.svg?sanitize=true)
 
 - [items](#predefined-items)
 - [layouts](#predefined-layouts)
