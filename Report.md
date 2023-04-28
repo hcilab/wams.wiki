@@ -1,31 +1,30 @@
 This is the old report I made back when working on this as my undergrad honours project at the University of Saskatchewan in 2018/2019.
 
----
-title: Software Architectures for Web-Based Multi-Display Environments
-author:
+### Metadata
+- title: Software Architectures for Web-Based Multi-Display Environments
+- author:
   - Michael van der Kamp, mjv761, 11190459
   - Supervisor`:` Carl Gutwin
   - Additional supervision and input by Scott Bateman
-date: April 16, 2019
-keywords: [multi-touch, multi-display, workspace, gestures, interaction, HCI]
-abstract: |
-  Interactive devices such as smartphones, tablets, and smartwatches are
-  becoming increasing ubiquitous. Collaborative applications remain relatively
-  few, however, owing to the inherent difficulty of coordinating activities
-  between devices. This project presents Workspaces Across Multiple Surfaces
-  (WAMS), an API for creating web-based multi-display applications that can be
-  aimed at multiple users collaborating or a single user seeking to increase
-  their available screen space. WAMS significantly reduces the difficulty of
-  creating such applications by handling coordination and networking
-  challenges, allowing programmers to write a multi-device application in much
-  the same way as they would write a traditional single-device application.
----
+- date: April 16, 2019
+- keywords: [multi-touch, multi-display, workspace, gestures, interaction, HCI]
 
-\clearpage
+### Abstract
+Interactive devices such as smartphones, tablets, and smartwatches are becoming
+increasing ubiquitous. Collaborative applications remain relatively few,
+however, owing to the inherent difficulty of coordinating activities between
+devices. This project presents Workspaces Across Multiple Surfaces (WAMS), an
+API for creating web-based multi-display applications that can be aimed at
+multiple users collaborating or a single user seeking to increase their
+available screen space. WAMS significantly reduces the difficulty of creating
+such applications by handling coordination and networking challenges, allowing
+programmers to write a multi-device application in much the same way as they
+would write a traditional single-device application.
+
 
 # Contents
 
-- [Introduction]
+- [Introduction](#Introduction)
 - [Basic Design]
 - [Core Concepts]
   - [Coordination]
@@ -48,7 +47,6 @@ abstract: |
 - [Deliverables]
 - [References]
 
-\clearpage
 
 # Introduction
 
@@ -98,7 +96,6 @@ programmer making use of the WAMS API.
     Children." Proceedings of the XVI International Conference on Human Computer
     Interaction 07-09 (2015): 1-2.
 
-\clearpage
 
 # Basic Design
 
@@ -171,7 +168,6 @@ page.[^design]
 [^mydocs]: <https://mvanderkamp.github.io/wams/>
 [^design]: <https://github.com/mvanderkamp/wams/blob/master/DESIGN.md>
 
-\clearpage
 
 # Core Concepts
 
@@ -484,7 +480,6 @@ exacerbate the issue and result in lag that is perceptible to the user. Given
 the significant improvement already obtained and the efficiency of the simple
 calculations, the current algorithm should therefore be sufficient.
 
-\clearpage
 
 # Support Environment
 
@@ -564,7 +559,6 @@ tag in `package.json`:
      channel.
    - **To everyone:** on the namespace.
 
-\clearpage
 
 ## Build Tools
 
@@ -651,7 +645,6 @@ The tools used and their rationale are as follows:
     This package provides the necessary plugins to enable `exuberant-ctags` for
     JavaScript.
 
-\clearpage
 
 ## Testing
 
@@ -680,7 +673,6 @@ Extra configuration can be found and placed in the `jest` field of
 `package.json`. The tests are incomplete, owing to the rapid pace of development
 and refactors since January.
 
-\clearpage
 
 # Evaluation
 
@@ -877,7 +869,6 @@ be addressed in the future:
     theoretically supported, although the application has only been tested with
     three concurrent devices.
 
-\clearpage
 
 # Deliverables
 
@@ -911,7 +902,6 @@ EXAMPLE replaced by the filename of the example.[^scaffold]
     placeholder for a programmer to fill in when starting to build a WAMS
     application.
 
-\clearpage
 
 # References
 
@@ -947,7 +937,6 @@ algorithms, tutorials, or other articles.
   Experiences with Ubiquitous Computing Rooms." IEEE Pervasive Computing 1,
   no. 2 (2002): 67-74.
 
-\clearpage
 
 ## Web Links
 
