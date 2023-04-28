@@ -54,8 +54,11 @@ sequenceDiagram
     client ->> client_socket: connect to WAMS socket namespace
 
     client_socket ->> server_socket: connect
+    sever_socket ->> server: connect
     break if clientLimit is reached on server
+        server ->> server_socket:  emit "FULL" and disconnect
         server_socket ->> client_socket: emit "FULL" and disconnect
+        client ->> browser: replace HTML with "full" message
     end
 
     note over server, server_socket: server instantiates controller, view
@@ -66,12 +69,15 @@ sequenceDiagram
     server ->> client: send INITIALIZE
     client ->> browser: load any client scripts or style sheets
     browser ->> http: request static files
-    http ->> browser: static files (via express)
+    http ->> express: request static files
+    express ->> http: static files
+    http ->> browser: static files
 
     note over server, client: client model records current application state
     client ->> server: emit LAYOUT
     note over server, client: server notes client view details
     server ->> user: emit 'connect' event
+    user ->> server: applies changes to model
     server ->> others: emit ADD_SHADOW
     server ->> client: emit UD_VIEW
 
