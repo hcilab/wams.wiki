@@ -236,7 +236,7 @@ determined by the scope of the `IdStamper` instance.
 
 ---
 
-![Graph of the client module](./graphs/mixins.png){width=70%}
+![Graph of the client module](./graphs/mixins.png)
 
 ## Mixin Pattern
 
