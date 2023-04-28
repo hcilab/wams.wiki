@@ -58,6 +58,7 @@ sequenceDiagram
     break if clientLimit is reached on server
         server ->> server_socket:  emit "FULL" and disconnect
         server_socket ->> client_socket: emit "FULL" and disconnect
+        client_socket ->> client: "FULL"
         client ->> browser: replace HTML with "full" message
     end
 
