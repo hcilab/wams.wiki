@@ -5,23 +5,6 @@ architectural design decisions, the purpose of each of the modules, and briefly
 discusses each of the classes. For more in-depth information about any
 particular class, method, or chunk of code, see the [documentation](https://mvanderkamp.github.io/wams/).
 
-## Contents
-
-- [Runtime Dependencies](#runtime-dependencies)
-- [Build Tools](#build-tools)
-- [Testing](#testing)
-- [Some Core Concepts](#some-core-concepts)
-- [Module Overview](#module-overview)
-- [Modules](#modules)
-  - [Shared](#shared)
-  - [Client](#client)
-  - [Server](#server)
-  - [Mixins](#mixins)
-  - [Gestures](#gestures)
-  - [Predefined](#predefined)
-- [Connection Establishment](#connection-establishment)
-- [References](#references)
-
 ## Runtime Dependencies
 
 This project has four runtime dependencies, as listed under the "dependencies"
