@@ -4,7 +4,7 @@ This is the old report I made back when working on this as my undergrad honours 
 - title: Software Architectures for Web-Based Multi-Display Environments
 - author:
   - Michael van der Kamp, mjv761, 11190459
-  - Supervisor`:` Carl Gutwin
+  - Supervisor: Carl Gutwin
   - Additional supervision and input by Scott Bateman
 - date: April 16, 2019
 - keywords: [multi-touch, multi-display, workspace, gestures, interaction, HCI]
