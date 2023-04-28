@@ -54,7 +54,7 @@ sequenceDiagram
     client ->> client_socket: connect to WAMS socket namespace
 
     client_socket ->> server_socket: connect
-    sever_socket ->> server: connect
+    server_socket ->> server: connect
     break if clientLimit is reached on server
         server ->> server_socket:  emit "FULL" and disconnect
         server_socket ->> client_socket: emit "FULL" and disconnect
