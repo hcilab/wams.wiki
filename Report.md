@@ -22,32 +22,6 @@ programmers to write a multi-device application in much the same way as they
 would write a traditional single-device application.
 
 
-# Contents
-
-- [Introduction](#Introduction)
-- [Basic Design]
-- [Core Concepts]
-  - [Coordination]
-  - [Message / Reporter Protocol]
-  - [Unique Identification]
-  - [Mixin Pattern]
-  - [Model-View-Controller]
-  - [Smooth and Responsive Interaction]
-- [Support Environment]
-  - [Runtime Dependencies]
-  - [Build Tools]
-  - [Testing]
-- [Evaluation]
-  - [Effectiveness]
-  - [Efficiency]
-  - [Generalizability]
-  - [Extensibility]
-  - [Limitations]
-  - [Multi-Device Gestures]
-- [Deliverables]
-- [References]
-
-
 # Introduction
 
 Interactive surfaces, be they smartphones, tablets, traditional desktops,
